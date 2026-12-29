@@ -18,6 +18,7 @@
 
 - [Runway](https://runwayml.com) - Advanced AI video generation and editing platform with Gen-3 Alpha model.
 - [Pika](https://pika.art) - AI-powered video generation tool that turns text and images into cinematic videos.
+- [LobbyClip](https://www.lobbyclip.com/) - Combines two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid MP4 generation.
 - [Kling AI](https://klingai.com) - AI video generation platform by Kuaishou with high-quality motion and physics.
 - [Sora](https://sora.com) - OpenAI's text-to-video model that generates realistic videos from text prompts.
 - [Luma Dream Machine](https://lumalabs.ai/dream-machine) - High-quality AI video generator that creates realistic shots from text and images.
